@@ -7,9 +7,9 @@ https://dp2702.github.io/ShiftReader/  — Shift Reader With Alarms And Favorite
 
 https://dp2702.github.io/radioaxar/  — Worldwide radio. Use the check stations button to filter working ones.
 
-https://estimania.app/Estimania — Daily Estimation Game
+https://estimania.app/ — Daily Estimation Game
 
-https://cartoonguesser.pythonanywhere.com/Cartoon Guessing Game - Guess Animated Characters
+https://cartoonguesser.pythonanywhere.com/ Cartoon Guessing Game - Guess Animated Characters -
 
 https://www.padlockgame.net/PADLOCK - try these number puzzle games to test your brain
 
