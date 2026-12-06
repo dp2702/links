@@ -1,0 +1,61 @@
+https://github.com/aukspot/dles?ysclid=mx5bw6a371440878461GitHub - aukspot/dles: A curated collection of over 800 free daily web games
+FAVES
+https://estimania.app/Estimania — Daily Estimation Game
+https://cartoonguesser.pythonanywhere.com/Cartoon Guessing Game - Guess Animated Characters
+https://www.padlockgame.net/PADLOCK - try these number puzzle games to test your brain
+https://muhashi.com/aita-guesser/AITA Guesser Game - Guess if the Reddit poster is the asshole
+https://langle.uk/Langle - Daily language guessing game
+Bridges Daily Max – 3 Free Hashi Puzzles Every Day
+
+
+
+Fun
+https://coindle.muhashi.com/Coindle - Guess as many coin flips in a row
+https://wordsfordays.com/words infinite crafting game👏👍😊 (haven't tried)
+https://www.hankgreen.com/fourbythree/ 4 × 3 by hank green (not tried actually looks fun)
+
+
+Mehs
+https://www.hexcodle.com/Hexcodle - The Daily Hexcode Guessing
+https://www.hexcodle.com/miniHexcodle - The Daily Hexcode Guessing Game
+https://costcodle.com/COSTCODLEcostcodle.comEnes
+
+Not tried
+https://guesstheaudio.com/GuessTheAudio - Your daily music guessing puzzle!
+https://meloguessr.com/MeloGuessr - The Interactive Music Game
+https://housle.house/Houslehousle.houseEnes
+https://www.hidden-mirrors.com/tutorialDaily
+https://www.faroutquiz.com/FAR OUTfaroutquiz.com
+https://pell.achromath.com/Pell 
+https://playpivots.com/Pivotsplaypivots.com
+https://tally-game.com/Tally - A Daily Numbers Puzzle Game
+https://sumplete.com/Sumplete – Free Daily Number Logic Puzzle
+https://www.timdle.com/mathTimdle Math - Daily Math Sorting Puzzle
+https://www.quolture.com/Quolture - Movie and TV quotes game
+https://flashpoptiles.com/en-USFlashPopTilesflashpoptiles.comPlay FlashPopTiles, a fast and captivating puzzle game. Connect tiles, reveal hidden patterns, and test your logic
+https://truncate.town/Truncate: A word-based strategy game
+https://verticle.netlify.app/Verticleverticle.netlify.app Wordle, but everything is normal
+https://bennw.github.io/werdel/#dailywɜːdəl - guess the IPA word!
+https://malthesers.github.io/soulsborndle/
+https://www.tf2dle.com/TF2DLEtf2dle.comA wordle like game for TF2
+https://archiguesser.com/ArchiGuesser
+https://pkyu.github.io/coastle/ Guess any coaster!
+https://www.talldle.com/ 
+https://picsey.io/ Welcome to Picsey
+https://www.alphalockgame.net/ALPHALOCK - free word game. A fun letter puzzle to challenge your mind
+https://simenmh.com/boggdle/
+https://wordnerd.co/23words/23 
+https://clickword.org/ClickWordclickword.org
+https://wordnerd.co/cluewords/Cluewords
+https://crosswordle.vercel.app/?daily=1Crosswordle - Sudoku meets Wordle
+https://www.dailygogen.com/enDaily Gogen
+https://foximax.com/FoxiMax - A Word Puzzle
+https://playfreestyle.co/Freestyle: the daily rhyming word game
+https://fibble.xyz/Fibblefibble.xyz
+https://huewords.snellman.net/Huewords is a word game with logical deduction elements. 
+https://plausiblegame.com/enPlausible - The dictionary game
+https://playscramble.vercel.app/?daily=1Scramble - Word game inspired by Boggle amp; 
+https://www.stackle.fun/Stackle: the daily word stacking game
+https://truncate.town/Truncate: A word-based strategy game
+https://lazyguyy.github.io/survivle/ Survivle is like Wordle except you have to try to avoid guessing the secret word for as long as possible. Its more challenging than you might expect!
+https://wrodeo.com/
