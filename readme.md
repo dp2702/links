@@ -2,6 +2,7 @@ https://github.com/aukspot/dles?ysclid=mx5bw6a371440878461GitHub - aukspot/dles:
 
 **FAVES**
 
+https://wolfe88.github.io/garbo_chess/ — Bot and local 2 player chess
 
 https://dp2702.github.io/ShiftReader/  — Shift Reader With Alarms And Favorites
 
