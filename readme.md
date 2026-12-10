@@ -2,6 +2,8 @@ https://github.com/aukspot/dles?ysclid=mx5bw6a371440878461GitHub - aukspot/dles:
 
 **FAVES**
 
+https://dp2702.github.io/AlarmClock/ — Alarm clock with intervals so you can create x many alarms that goes off every 8 minutes.
+
 https://wolfe88.github.io/garbo_chess/ — Bot and local 2 player chess
 
 https://dp2702.github.io/ShiftReader/  — Shift Reader With Alarms And Favorites
