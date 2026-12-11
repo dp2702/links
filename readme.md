@@ -33,19 +33,14 @@ Bridges Daily Max – 3 Free Hashi Puzzles Every Day
 
 https://coindle.muhashi.com/Coindle - Guess as many coin flips in a row
 
-https://wordsfordays.com/ infinite crafting game👏👍😊 (haven't tried)
-
 https://www.hankgreen.com/fourbythree/ 4 × 3 by hank green (not tried actually looks fun)
 
 
 **Mehs**
 
 
-https://www.hexcodle.com/Hexcodle - The Daily Hexcode Guessing
+https://www.hexcodle.com/ - The Daily Hexcode Guessing
 
-https://www.hexcodle.com/miniHexcodle - The Daily Hexcode Guessing Game
-
-https://costcodle.com/COSTCODLEcostcodle.comEnes
 
 **Not tried**
 
