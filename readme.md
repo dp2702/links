@@ -10,6 +10,10 @@ https://dp2702.github.io/ShiftReader/  — Shift Reader With Alarms And Favorite
 
 https://dp2702.github.io/radioaxar/  — Worldwide radio. Use the check stations button to filter working ones.
 
+https://www.borjamorales.com/3d-piano-player/ — piano with keyboard controls and 3d. it's cool.
+
+https://shreyagarwal13.github.io/typing-speed-test/ — Typing test. Nerd.
+
 https://estimania.app/ — Daily Estimation Game
 
 https://cartoonguesser.pythonanywhere.com/ Cartoon Guessing Game - Guess Animated Characters -
